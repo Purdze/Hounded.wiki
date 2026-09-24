@@ -59,7 +59,7 @@ public final class ManhuntListener implements Listener {
     @EventHandler
     public void onStart(HoundedRoundStartEvent event) {
         if (event.hunters().size() > 10) {
-            event.setCancelled(true); // e.g. enforce a team size limit
+            event.setCancelled(true);
         }
     }
 }

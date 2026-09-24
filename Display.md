@@ -8,6 +8,6 @@ During a round, everyone in it sees a boss bar, or a scoreboard sidebar if `disp
 
 Distances are horizontal blocks, like the X/Z on F3. `display.show-distance: false` hides them.
 
-The display is hidden outside a round. Changing `display.mode` takes effect on `/hounded reload`, even mid-round.
+The display is hidden outside a round.
 
 The texts are under `display.*` in `messages.yml`; see [Translating Messages](Translating-Messages).

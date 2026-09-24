@@ -10,7 +10,7 @@ Every hunter gets a tracking compass when the round starts, and again after dyin
 In the Nether and the End it points properly, where a normal compass would spin.
 
 ## Updating
-- **`auto` mode** (default): it updates by itself every `compass.update-interval-ticks` (20 ticks = 1 second).
+- **`auto` mode** (default): it updates by itself every `compass.update-interval-ticks`.
 - **`manual` mode:** right-click to update it.
 
 Hunters are told which mode is on when they get the compass.

@@ -36,7 +36,7 @@ That's `rules.friendly-fire: false`, the default.
 ## Setup
 
 **My config changes did nothing.**
-Run `/hounded reload`. If a value is invalid, the console says which key and uses the default. If reloading fails completely, the previous config stays active.
+Run `/hounded reload`, then check the console for warnings about invalid values. See [Configuration](Configuration).
 
 **My message changes don't show.**
 Run `/hounded reload`, and check your MiniMessage tags are closed. See [Translating Messages](Translating-Messages).
