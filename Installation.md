@@ -8,6 +8,8 @@
 2. Start or restart the server. Hounded creates `plugins/Hounded/config.yml` and `messages.yml`.
 3. Join as an operator: you'll get a short start guide in chat until the first round is played.
 
+Hounded sends anonymous usage stats through bStats; see the [FAQ](FAQ#does-hounded-collect-data) to turn it off.
+
 Next: the [Server Setup Guide](Server-Setup-Guide).
 
 ## Updating

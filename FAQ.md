@@ -52,6 +52,9 @@ It shows to admins until the first round is started. Turn it off with `quick-sta
 **Does it work on Spigot or Folia?**
 No. Hounded needs Paper 1.21.4 or newer, or a Paper-based server such as Purpur.
 
+**Does Hounded collect data?**
+Only anonymous usage stats through [bStats](https://bstats.org/docs/server-owners): how many servers and players use Hounded, and which Minecraft, Java and Hounded versions they run. No player names or IP addresses are stored. To turn it off for all plugins, set `enabled: false` in `plugins/bStats/config.yml`.
+
 **Does it reset the world after a round?**
 No. Use a world management plugin, or swap worlds between rounds.
 
